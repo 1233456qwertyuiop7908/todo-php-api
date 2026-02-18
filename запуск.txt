@@ -1,0 +1,24 @@
+Шаг 2: Переход в папку проекта
+bash
+cd /Users/ioweyoi/Desktop/tzPHP
+Шаг 3: Запуск сервера
+bash
+php -S localhost:8000 -t public
+Сервер будет работать в этом терминале
+
+Шаг 4: Тестирование API (в новом терминале)
+bash
+cd /Users/ioweyoi/Desktop/tzPHP
+./test-api.sh
+Шаг 5: Проверка в браузере
+Откройте в браузере: http://localhost:8000/tasks
+
+Что происходит при запуске:
+PHP сервер обслуживает запросы из папки public/
+База данных SQLite автоматически создается в database/tasks.db
+REST API отвечает на запросы по эндпоинтам:
+GET /tasks - все задачи
+POST /tasks - создать задачу
+GET /tasks/{id} - получить задачу
+PUT /tasks/{id} - обновить задачу
+DELETE /tasks/{id} - удалить задачу

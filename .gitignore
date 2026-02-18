@@ -1,0 +1,26 @@
+# База данных SQLite
+database/tasks.db
+database/*.db-journal
+
+# Логи
+*.log
+
+# Временные файлы
+*.tmp
+*.temp
+
+# IDE файлы
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+
+# PHP
+vendor/
+composer.lock
+
+# Ошибки сервера
+error_log
